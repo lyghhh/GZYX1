@@ -1,0 +1,84 @@
+{
+  "plcSetLists": [
+    {
+      "Name": "外法兰",
+      "isReadToPlc": false,
+      "PlcAddress": "100-200",
+      "Voltage": "A",
+      "constData": 0,
+      "isWriteToPlc": false
+    },
+    {
+      "Name": "内法兰",
+      "isReadToPlc": false,
+      "PlcAddress": "100-200",
+      "Voltage": "B",
+      "constData": 0,
+      "isWriteToPlc": true
+    },
+    {
+      "Name": "球1",
+      "isReadToPlc": true,
+      "PlcAddress": "1",
+      "Voltage": "C",
+      "constData": 0,
+      "isWriteToPlc": true
+    },
+    {
+      "Name": "球2",
+      "isReadToPlc": false,
+      "PlcAddress": "1",
+      "Voltage": "D",
+      "constData": 0,
+      "isWriteToPlc": false
+    },
+    {
+      "Name": "球3",
+      "isReadToPlc": false,
+      "PlcAddress": "E",
+      "Voltage": "A",
+      "constData": 0,
+      "isWriteToPlc": false
+    },
+    {
+      "Name": "球4",
+      "isReadToPlc": false,
+      "PlcAddress": "C",
+      "Voltage": "A",
+      "constData": 0,
+      "isWriteToPlc": false
+    },
+    {
+      "Name": "球5",
+      "isReadToPlc": false,
+      "PlcAddress": "F",
+      "Voltage": "C",
+      "constData": 0,
+      "isWriteToPlc": false
+    },
+    {
+      "Name": "球6",
+      "isReadToPlc": false,
+      "PlcAddress": "C",
+      "Voltage": "CC",
+      "constData": 0,
+      "isWriteToPlc": false
+    },
+    {
+      "Name": "球7",
+      "isReadToPlc": false,
+      "PlcAddress": "100",
+      "Voltage": "AC",
+      "constData": 0,
+      "isWriteToPlc": false
+    },
+    {
+      "Name": "球8",
+      "isReadToPlc": false,
+      "PlcAddress": "C",
+      "Voltage": "A",
+      "constData": 0,
+      "isWriteToPlc": false
+    }
+  ]
+}
